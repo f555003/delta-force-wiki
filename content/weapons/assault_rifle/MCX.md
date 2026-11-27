@@ -10,6 +10,9 @@ tags:
 ### 📊 歷代方案對比
 | 版本 | 武器備註 | 來源 | 國際服改槍碼 | 陸服價格 | 其他備註 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| S12 | 炎魂MCX性价比版 | always聰聰 | `MCX LT突擊步槍-烽火地帶(搜打撤)-6M0NIO8057O72FHH08LMM` | 25W | 2026/11/22 20W |
+| S12 | 炎魂MCX腰射双修版 | always聰聰 | `MCX LT突擊步槍-烽火地帶(搜打撤)-6M0NJ30057O72FHH08LMM` | 34W | 2026/11/22 29W |
+| S12 | 炎魂MCX大弹匣版 | always聰聰 | `MCX LT突擊步槍-烽火地帶(搜打撤)-6M0NJEO057O72FHH08LMM` | 36W | 2026/11/22 31W |
 | S12 | 焰魂MCX顶配版A（骨架） | always聰聰 | `MCX LT突擊步槍-烽火地帶(搜打撤)-6LSOJ9G057O72FHH08LMM` | 52W | 2026/11/10 59W |
 | S12 | 焰魂MCX顶配版A（CT） | always聰聰 | `MCX LT突擊步槍-烽火地帶(搜打撤)-6LSOJGK057O72FHH08LMM` | 52W | 2026/11/10 60W |
 | S12 | 焰魂MCX顶配版B（骨架） | always聰聰 | `MCX LT突擊步槍-烽火地帶(搜打撤)-6LSOKC4057O72FHH08LMM` | 52W | 2026/11/10 48W |
@@ -89,8 +92,8 @@ tags:
 ---
 
 ### 參考連結
+- [三角洲行动 24万近战S级强度！版本隐藏性价比玩法，混装弹炎魂MCX优缺点介绍与改法教学！【S】](https://www.youtube.com/watch?v=XNP3XtpZHPo)
 - [三角洲行动 胸腹同伤＋爆炸弹药！新一代近战之神，爆炸弹炎魂MCX优缺点介绍与改法教学！【S】](https://www.youtube.com/watch?v=fUvFQBGAS6E)
-  - [Garena-PC 改槍碼留言](https://www.youtube.com/watch?v=fUvFQBGAS6E&lc=UgzOk65tG2YKnQFWbOZ4AaABAg)
 
 ---
 
