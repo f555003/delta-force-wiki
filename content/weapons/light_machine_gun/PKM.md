@@ -58,7 +58,6 @@ tags:
 
 ### 參考連結
 - [三角洲行动 S＋级输出！丝滑操控手感！S12最新近战之神斗牛犬PKM全面解析与改法教学！【S】](https://www.youtube.com/watch?v=w9iPOMiEaLc)
-  - [Garena-PC 改槍碼留言](https://www.youtube.com/watch?v=w9iPOMiEaLc&lc=UgyuSqLWt7plhsP_PZx4AaABAg)
 
 <details>
 <summary>📦 黑潮爆破 S11 參考影片</summary>
