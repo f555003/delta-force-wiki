@@ -10,6 +10,7 @@ tags:
 ### 📊 歷代方案對比
 | 版本 | 武器備註 | 來源 | 國際服改槍碼 | 陸服價格 | 其他備註 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| S12 | 超屌腰射 | WuWei無為 | `PKM通用機槍-烽火地帶(搜打撤)-6M0QCRC03RBMNS7FRL5H4` | N/A | 影片說明欄未列價格 |
 | S12 | 斗牛犬PKM高操控开镜版 | always聰聰 | `PKM通用機槍-烽火地帶(搜打撤)-6LSOSN0057O72FHH08LMM` | N/A | 2026/11/10 39W |
 | S12 | 斗牛犬PKM均衡開鏡版 | always聰聰 | `PKM通用機槍-烽火地帶(搜打撤)-6LSOSUG057O72FHH08LMM` | N/A | 2026/11/10 41W |
 | S12 | 斗牛犬PKM均衡腰射双修版 | always聰聰 | `PKM通用機槍-烽火地帶(搜打撤)-6LSOT9G057O72FHH08LMM` | N/A | 2026/11/10 43W |
@@ -57,6 +58,7 @@ tags:
 ---
 
 ### 參考連結
+- [【WuWei】《三角洲行動》最適合單排／普通玩家的賺錢攻略來了！高CP值出裝、超親民改槍碼與實戰打法一次傳授給你！](https://www.youtube.com/watch?v=yNSLQ3Hg_YA) — WuWei無為
 - [三角洲行动 S＋级输出！丝滑操控手感！S12最新近战之神斗牛犬PKM全面解析与改法教学！【S】](https://www.youtube.com/watch?v=w9iPOMiEaLc)
 
 <details>
