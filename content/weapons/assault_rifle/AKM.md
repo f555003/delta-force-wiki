@@ -7,24 +7,16 @@ tags:
 
 # AKM
 ## 烽火地帶方案
+
 ### 📊 歷代方案對比
-| 版本 | 武器備註 | 來源 | 國際服改槍碼 | 陸服價格 | 其他備註 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| S12 | AKM 超性價比版 | always聰聰 | `AKM突擊步槍-烽火地帶(搜打撤)-6M58TRG057O72FHH08LMM` | 16W | Garena-PC 約 15W（留言價格） |
-| S12 | AKM 性價比中改版 | always聰聰 | `AKM突擊步槍-烽火地帶(搜打撤)-6M56TBO057O72FHH08LMM` | 25W | Garena-PC 約 26W（留言價格） |
-| S12 | 腰射AKM | WuWei無為 | `AKM突擊步槍-烽火地帶(搜打撤)-6M0QB6003RBMNS7FRL5H4` | N/A | 影片說明欄未列價格 |
 
-<details>
-<summary>📦 點擊展開／折疊 S12 前歷史方案</summary>
+#### S12
 
-| 版本 | 武器備註 | 來源 | 國際服改槍碼 | 陸服價格 | 其他備註 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| S10 | 颗秒AKM纯粹粑粑版 | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2LUC057O72FHH08LMM` | 18 | 2026/07/25 16 |
-| S10 | 颗秒AKM强化粑粑版 | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2M4K057O72FHH08LMM` |  | 2026/07/25 19 |
-| S10 | 颗秒AKM满改A版（沙暴锚点） | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2MAG057O72FHH08LMM` | 30 | 2026/07/25 28 |
-| S10 | 颗秒AKM满改B版（俄消UR） | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2MKO057O72FHH08LMM` | 30 | 2026/07/25 28 |
-
-</details>
+| 武器備註 | 來源 | 國際服改槍碼 | 陸服價格 | 其他備註 |
+| :--- | :--- | :--- | :--- | :--- |
+| AKM 超性價比版 | always聰聰 | `AKM突擊步槍-烽火地帶(搜打撤)-6M58TRG057O72FHH08LMM` | 16W | Garena-PC 約 15W（留言價格） |
+| AKM 性價比中改版 | always聰聰 | `AKM突擊步槍-烽火地帶(搜打撤)-6M56TBO057O72FHH08LMM` | 25W | Garena-PC 約 26W（留言價格） |
+| 腰射AKM | WuWei無為 | `AKM突擊步槍-烽火地帶(搜打撤)-6M0QB6003RBMNS7FRL5H4` | N/A | 影片說明欄未列價格 |
 
 ---
 
@@ -36,6 +28,30 @@ tags:
 - Garena-PC 改槍碼、配件與價格依影片下方 @05zn 的留言整理；瞄具、雷射與貼片可能依留言者習慣調整，並非完全等同影片畫面。價格會變動。
 - 留言註記的更新日期早於影片發布日期，故價格日期待確認。
 
+---
+
+### 參考連結
+- [三角洲行动 16万就能稳压！经典老牌性价比大口径武器AKM全面解析与改法教学！【A+】](https://www.youtube.com/watch?v=5vkVgcdjEfM) — always聰聰
+- [【WuWei】《三角洲行動》最適合單排／普通玩家的賺錢攻略來了！高CP值出裝、超親民改槍碼與實戰打法一次傳授給你！](https://www.youtube.com/watch?v=yNSLQ3Hg_YA) — WuWei無為
+
+<details>
+<summary>📦 點擊展開／折疊 S12 前歷史方案</summary>
+
+### 📊 歷代方案對比
+
+#### S10
+
+##### 改槍碼
+
+| 武器備註 | 來源 | 國際服改槍碼 | 陸服價格 | 其他備註 |
+| :--- | :--- | :--- | :--- | :--- |
+| 颗秒AKM纯粹粑粑版 | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2LUC057O72FHH08LMM` | 18 | 2026/07/25 16 |
+| 颗秒AKM强化粑粑版 | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2M4K057O72FHH08LMM` |  | 2026/07/25 19 |
+| 颗秒AKM满改A版（沙暴锚点） | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2MAG057O72FHH08LMM` | 30 | 2026/07/25 28 |
+| 颗秒AKM满改B版（俄消UR） | always聰聰 | `AKM突擊步槍-烽火地帶-6KP2MKO057O72FHH08LMM` | 30 | 2026/07/25 28 |
+
+##### 細節說明
+
 **2026/07/25 方案**
 
 - 颗秒AKM满改A版（沙暴锚点）
@@ -44,9 +60,13 @@ tags:
 - 颗秒AKM满改B版（俄消UR）
 	*後握把:RK3/任意後握把，影片預設RK3
 
+##### 參考連結
+
+- [三角洲行动 20万强化粑粑流不浪费任何属性！全网最细最全颗秒AKM改法与技巧教学！【A+】-2026/07/25](https://www.youtube.com/watch?v=kkeqXcbjJCw)
+
+</details>
 
 ---
-
 
 ## 黑潮爆破方案
 | 方案 | 改槍碼 | 費用 | Garena-PC | 備註 |
@@ -56,18 +76,11 @@ tags:
 ---
 
 ### 細節說明:
-<details>
-<summary>根據武器備註補充說明</summary>
-
 - N/A
-</details>
 
 ---
 
 ### 參考連結
-- [三角洲行动 16万就能稳压！经典老牌性价比大口径武器AKM全面解析与改法教学！【A+】](https://www.youtube.com/watch?v=5vkVgcdjEfM) — always聰聰
-- [【WuWei】《三角洲行動》最適合單排／普通玩家的賺錢攻略來了！高CP值出裝、超親民改槍碼與實戰打法一次傳授給你！](https://www.youtube.com/watch?v=yNSLQ3Hg_YA) — WuWei無為
-- [三角洲行动 20万强化粑粑流不浪费任何属性！全网最细最全颗秒AKM改法与技巧教学！【A+】-2026/07/25](https://www.youtube.com/watch?v=kkeqXcbjJCw)
 - [三角洲行动 无后坐焚决来袭！黑潮爆破改枪教学第三期：精锐级武器优缺点介绍与改法教学！](https://www.youtube.com/watch?v=ZYIj1J06RQ0)
 
 ---
